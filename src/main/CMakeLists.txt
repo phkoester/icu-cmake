@@ -189,8 +189,8 @@ add_custom_command(
 
 add_custom_command(
   OUTPUT  ${datFile}
-  COMMAND icu-pkgdata -m common -q -c -p ${ICU_DATA_NAME} -s ${dataOutDir} -T ${dataTmpDir} -d ${ICU_DATA_DIR}
-            ${dataList}
+  COMMAND icu-pkgdata -m common -q -c -p ${ICU_DATA_NAME} -s ${dataOutDir} -T ${dataTmpDir}
+    -d ${ICU_DATA_DIR} ${dataList}
   DEPENDS icu-pkgdata ${dataList}
   COMMENT "icu-cmake: Packaging ${ICU_DATA_NAME}.dat"
   VERBATIM
