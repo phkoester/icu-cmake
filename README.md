@@ -1,6 +1,8 @@
 # icu-cmake
 
-[![CI](https://github.com/phkoester/icu-cmake/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/phkoester/icu-cmake/actions/workflows/ci.yml?query=branch%3Amain)
+[![Linux](https://github.com/phkoester/icu-cmake/actions/workflows/ci-linux.yml/badge.svg?branch=main)](https://github.com/phkoester/icu-cmake/actions/workflows/ci-linux.yml?query=branch%3Amain)
+[![macOS](https://github.com/phkoester/icu-cmake/actions/workflows/ci-macos.yml/badge.svg?branch=main)](https://github.com/phkoester/icu-cmake/actions/workflows/ci-macos.yml?query=branch%3Amain)
+[![Windows](https://github.com/phkoester/icu-cmake/actions/workflows/ci-windows.yml/badge.svg?branch=main)](https://github.com/phkoester/icu-cmake/actions/workflows/ci-windows.yml?query=branch%3Amain)
 
 icu-cmake adds a CMake build to [ICU4C](https://github.com/unicode-org/icu). It downloads the ICU4C release
 source and data files, builds ICU’s own data tools, generates the ICU data from the text sources, and
