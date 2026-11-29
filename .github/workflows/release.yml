@@ -1,8 +1,8 @@
 # release.yml
 #
 # Creates a GitHub release when a tag `v*` is pushed. The release notes consist of the subjects of the
-# commits since the previous tag, except the placeholder `(No commit message.)`, and a link comparing both
-# tags. The first tag is noted as the initial release. The tag message is never used.
+# commits since the previous tag, except the placeholders `(No commit message.)` and `...`, and a link
+# comparing both tags. The first tag is noted as the initial release. The tag message is never used.
 
 name: Release
 
@@ -37,7 +37,7 @@ jobs:
               echo "Initial release."
             else
               changes=$(git log --no-merges --format='- %s' "$prev..$TAG" |
-                grep -vxF -- '- (No commit message.)' || true)
+                grep -vxF -e '- (No commit message.)' -e '- ...' || true)
               if [ -n "$changes" ]; then
                 printf '## Changes\n\n%s\n\n' "$changes"
               fi
